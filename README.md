@@ -6,15 +6,15 @@ You have fourteen rounds, seven infected closing in and a yellow cab between you
 
 ![First-person combat on a rain-soaked street in Times Square](Images/Combat.png)
 
-> The bilingual Windows demo is in testing. The download will appear under Releases once the build is verified.
-
-## Play the demo
+> The Windows installer is being tested before public release. The game will be available from Releases.\n\n## Play the demo
 
 Last Stop is a free, single-player survival horror game for Windows. It runs offline. The demo contains blood, horror scenes and flashing lights.
 
-1. Open [Releases](https://github.com/fra84x/last-stop-manhattan/releases) and look for **Last-Stop-Manhattan-Win64.zip** under Assets. GitHub’s automatic *Source code* downloads contain the project page and screenshots.
-2. Extract the entire ZIP into a writable folder and read the [terms of use](TERMS.txt). Keep the `Windows` folder next to the launchers.
-3. Run **AVVIA.cmd**. Select **English** or **Italiano** on first launch, then press **Enter** to start a game. Press **L** on the title screen to change languages later.
+1. Select **Last-Stop-Manhattan-Setup-Win64.exe** under **Assets** on the [release page](https://github.com/fra84x/last-stop-manhattan/releases). The automatic *Source code* archives contain this page and screenshots.
+2. Run the installer, read the [terms](TERMS.txt) and choose an installation folder. A desktop shortcut is optional. Start **Last Stop Manhattan** from the Windows Start menu.
+3. Press **2** for English or **1** for Italian. Press **Enter** at the title screen to start. Use **L** on the title screen or while paused to switch languages. The Siren speaks Italian with subtitles in your chosen language.
+
+[Language selection](Images/Language.png)　·　[Controls](Images/Controls.png)
 
 ## Survive the first wave
 
@@ -41,7 +41,7 @@ Playing on a laptop? You can keep moving with **W**, turn with the **arrow keys*
 | --- | --- | --- |
 | [![Daylight at One Times Square](Images/Daylight.png)](Images/Daylight.png) | [![A close-up of the Siren](Images/Siren.png)](Images/Siren.png) | [![The Theater District after dark](Images/Theaters.png)](Images/Theaters.png) |
 
-Launch **GIORNO.cmd** for daylight or **PANORAMA.cmd** for a night tour without enemies. Press **P** to pause and use the arrow keys to browse 39 viewpoints. At the title screen, **F8** opens the character gallery.
+Press **F10** on the title screen to explore without enemies. Use **T** to switch to daylight. Press **P** to pause and use the arrow keys to browse 39 viewpoints. At the title screen, **F8** opens the character gallery.
 
 The walkable area covers Midtown from 42nd to 47th Street between Sixth and Eighth Avenues. The skyline and bridges extend beyond that area. The city combines New York public data with original models. Vehicles are stationary. Some signs, storefronts and street details are fictional. All screenshots come from the game.
 
@@ -61,10 +61,10 @@ These [benchmark results](BENCHMARKS.md) were measured offscreen on a GeForce RT
 
 ## Verify the download
 
-Compare the result of the following PowerShell command with the SHA-256 file attached to the same release.
+This demo is unsigned. Windows may show an unknown publisher warning. Before running the installer, compare the result of this PowerShell command with the SHA-256 value on the release page.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Last-Stop-Manhattan-Win64.zip
+Get-FileHash -Algorithm SHA256 .\Last-Stop-Manhattan-Setup-Win64.exe
 ```
 
 [Report a problem](https://github.com/fra84x/last-stop-manhattan/issues) with your game version, graphics card, resolution and the steps that reproduce it. Please remove any personal information from screenshots or logs before posting.

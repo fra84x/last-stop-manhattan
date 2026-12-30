@@ -6,7 +6,7 @@ These measurements come from a Windows Shipping build running the offline map be
 
 ## Five waves to the subway
 
-At the title screen press **F7**, choose a quality setting and press **B**. The benchmark simulates player input in real time through five waves and 65 kills, ending at the subway exit. **Esc** cancels the run. Your best score stays unchanged. After the run, press **Enter** to return to graphics options. On a supported RTX card you can press **F6** to switch reconstruction methods and **B** to compare the next run. Reports are saved in `Profilo/Saved/Prove`.
+At the title screen press **F7**, choose a quality setting and press **B**. The benchmark simulates player input in real time through five waves and 65 kills, ending at the subway exit. **Esc** cancels the run. Your best score stays unchanged. After the run, press **Enter** to return to graphics options. On a supported RTX card you can press **F6** to switch reconstruction methods and **B** to compare the next run. Reports are saved in `%LOCALAPPDATA%\Last Stop Manhattan\Profilo\Saved\Prove`.
 
 The averages include quieter stretches between waves. P95 and P99 show how long it took to render 95% and 99% of frames respectively. The final column counts frames longer than 50 ms. At 60 fps each frame has a budget of 16.67 ms.
 
