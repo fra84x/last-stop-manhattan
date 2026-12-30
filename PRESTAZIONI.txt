@@ -1,0 +1,119 @@
+﻿LAST STOP   /   MANHATTAN
+Prestazioni della versione Windows   ·   Studio Cinema
+
+NVIDIA GeForce RTX 5070 Laptop GPU   ·   8151 MiB   ·   Driver 610.74
+Unreal Engine 5.9   ·   DirectX 12   ·   MetaHuman   ·   Windows x64
+
+Medie in fotogrammi al secondo. A parità di scena, valori più alti
+indicano maggiore fluidità. Non è attiva la generazione di fotogrammi.
+
+Uscita        Profilo   Ricostruzione     Ingresso      Piazza     Orda    Teatri
+───────────────────────────────────────────────────────────────────────────────
+1920×1200     Ultra     DLSS Qualità      1280×800       110,7    104,1     129,0
+1920×1200     Ultra     TSR 67%           1280×800       116,4    108,9     135,1
+1920×1200     Ultra     DLAA              1920×1200       69,5     65,6      77,3
+1920×1200     Ultra     TSR 100%          1920×1200       68,3     65,0      75,3
+1920×1200     Cinema    DLSS Qualità      1280×800        54,8     53,1      67,4
+1920×1200     Cinema    DLAA              1920×1200       28,4     28,4      36,5
+2560×1440     Ultra     DLSS Qualità      1707×960        79,1     74,5      87,7
+2560×1440     Ultra     DLAA              2560×1440       47,2     45,6      52,1
+2560×1440     Ultra     TSR 100%          2560×1440       47,2     45,4      52,0
+2560×1440     Ultra     TSR 67%           1707×960        85,9     81,2      97,2
+2560×1440     Cinema    DLSS Qualità      1707×960        37,6     37,1      47,5
+2560×1440     Cinema    DLAA              2560×1440       19,4     19,7      25,0
+2560×1600     Ultra     DLSS Qualità      1707×1067       73,8     69,7      82,1
+2560×1600     Ultra     DLAA              2560×1600       42,3     40,6      46,2
+2560×1600     Ultra     TSR 100%          2560×1600       41,2     40,0      45,2
+2560×1600     Ultra     TSR 67%           1707×1067       78,7     74,6      88,1
+2560×1600     Cinema    DLSS Qualità      1707×1067       33,8     33,3      42,3
+2560×1600     Cinema    DLAA              2560×1600       17,0     17,3      21,8
+3840×2160     Ultra     DLSS Qualità      2560×1440       42,4     41,0      46,1
+3840×2160     Ultra     DLSS Bilanciato   2227×1253       50,6     48,9      55,2
+3840×2160     Ultra     DLSS Prestazioni  1920×1080       54,9     52,8      59,0
+3840×2160     Cinema    DLSS Qualità      2560×1440       18,2     18,5      23,2
+3840×2160     Cinema    DLSS Bilanciato   2227×1253       22,9     23,1      29,0
+3840×2160     Cinema    DLSS Prestazioni  1920×1080       27,8     27,3      33,5
+
+Tempo del fotogramma al 95° percentile, in millisecondi. Più basso è
+meglio. In ciascuna prova circa il 95% dei fotogrammi è rientrato
+nel tempo indicato. A 60 FPS il tempo disponibile è 16,67 ms.
+
+Uscita        Profilo   Ricostruzione     Ingresso      Piazza     Orda    Teatri
+───────────────────────────────────────────────────────────────────────────────
+1920×1200     Ultra     DLSS Qualità      1280×800       10,29    11,26      9,58
+1920×1200     Ultra     TSR 67%           1280×800       10,04    11,09      9,25
+1920×1200     Ultra     DLAA              1920×1200      15,69    16,87     14,65
+1920×1200     Ultra     TSR 100%          1920×1200      16,16    17,02     15,17
+1920×1200     Cinema    DLSS Qualità      1280×800       19,88    20,52     16,66
+1920×1200     Cinema    DLAA              1920×1200      38,09    38,83     29,97
+2560×1440     Ultra     DLSS Qualità      1707×960       14,09    14,94     13,22
+2560×1440     Ultra     DLAA              2560×1440      22,95     23,8     20,94
+2560×1440     Ultra     TSR 100%          2560×1440       22,9    23,88     21,08
+2560×1440     Ultra     TSR 67%           1707×960       13,09    14,03     12,05
+2560×1440     Cinema    DLSS Qualità      1707×960       28,63    28,97     23,09
+2560×1440     Cinema    DLAA              2560×1440      55,98    55,83     43,33
+2560×1600     Ultra     DLSS Qualità      1707×1067      15,03    16,12     14,12
+2560×1600     Ultra     DLAA              2560×1600      25,66     26,6      23,6
+2560×1600     Ultra     TSR 100%          2560×1600      26,59    27,26     24,19
+2560×1600     Ultra     TSR 67%           1707×1067      14,28    14,97      13,2
+2560×1600     Cinema    DLSS Qualità      1707×1067       31,8    32,54     25,89
+2560×1600     Cinema    DLAA              2560×1600      66,27    64,32     49,71
+3840×2160     Ultra     DLSS Qualità      2560×1440      25,44    26,22     23,47
+3840×2160     Ultra     DLSS Bilanciato   2227×1253      21,23    22,12     19,99
+3840×2160     Ultra     DLSS Prestazioni  1920×1080      19,69    20,69     18,77
+3840×2160     Cinema    DLSS Qualità      2560×1440      60,23     59,1     46,69
+3840×2160     Cinema    DLSS Bilanciato   2227×1253      47,15    47,62     38,15
+3840×2160     Cinema    DLSS Prestazioni  1920×1080      39,09    39,93     32,62
+
+Metodo
+
+Misure locali del gioco compilato in modalità Shipping. Il test esegue
+una sequenza ripetibile fuori schermo con rendering sulla GPU. Per ogni
+scena scarta i primi 120 fotogrammi e misura i 540 seguenti. La media
+è il rapporto fra il numero di fotogrammi e il tempo trascorso. Include
+il lavoro della CPU e della GPU. Non misura la latenza del monitor.
+
+Piazza   Times Square con 7 nemici
+Orda     Stesso tratto con 22 nemici animati
+Teatri   Percorso lungo la West 44th Street senza nemici
+
+DLSS Qualità e TSR 67% partono dallo stesso numero di pixel.
+DLAA e TSR 100% usano la risoluzione di uscita. I log delle prove
+NVIDIA controllano che il motore abbia elaborato i fotogrammi con NGX.
+Per cambiare la resa durante una partita premi F7. Usa F6 per il
+confronto e F4 per leggere i tempi sul tuo PC.
+
+Le immagini del filmato in 4K sono acquisite singolarmente. La frequenza
+del video è indipendente dai fotogrammi al secondo ottenuti giocando.
+Il risultato varia con driver, temperatura, alimentazione, risoluzione,
+programmi aperti e contenuto visibile. La visita Cesium è separata
+e non rientra in queste misurazioni.
+
+Campagna completa in tempo reale
+
+Nel menu del titolo premi F7 e poi B per provare le tue impostazioni.
+Esc interrompe la prova. Alla fine puoi confrontare la media e il tempo
+al 95° con il tentativo precedente. Ogni rapporto completato si trova
+in Profilo\Saved\Prove. La prova non cambia il record o i controlli.
+
+Uscita       Profilo  Metodo               FPS     P95 ms   P99 ms   >50 ms
+───────────────────────────────────────────────────────────────────────────────
+1920×1200    Ultra    DLSS Qualità       107,7     10,37    10,79       0
+1920×1200    Ultra    TSR 67%            107,7     10,46    11,06       0
+2560×1440    Ultra    DLSS Qualità        77,2     14,59    15,19       0
+2560×1440    Ultra    TSR 67%             82,7     13,65    14,37       0
+2560×1600    Ultra    DLSS Qualità        75,0     14,71    15,24       0
+2560×1600    Ultra    TSR 67%             75,0     14,90    15,53       1
+3840×2160    Ultra    DLSS Prestazioni    50,8     22,17    23,14       0
+1920×1200    Cinema   DLSS Qualità        55,5     20,20    20,99       0
+
+Il gioco Windows disegna la scena fuori schermo. Ogni prova ripercorre
+cinque ondate, 65 eliminazioni e la fuga in metropolitana. Il giocatore
+automatico simula i comandi e usa le stesse regole della partita. La
+colonna finale conta i fotogrammi sopra 50 ms. Il P99 indica il tempo
+entro il quale rientra il 99% dei fotogrammi. Nei test in formato 16:10
+Ultra esegue prima DLSS Qualità e poi TSR nella stessa sessione. Le altre
+misurazioni si svolgono in sessioni separate.
+
+Le medie sull’intero percorso includono i tratti tranquilli e le pause
+fra le ondate. I valori per le singole scene si trovano sopra.
