@@ -6,7 +6,9 @@ You have fourteen rounds, seven infected closing in and a yellow cab between you
 
 ![First-person combat on a rain-soaked street in Times Square](Images/Combat.png)
 
-> The Windows installer is being tested before public release. The game will be available from Releases.\n\n## Play the demo
+> The Windows installer is being tested before public release. The game will be available from Releases.
+
+## Play the demo
 
 Last Stop is a free, single-player survival horror game for Windows. It runs offline. The demo contains blood, horror scenes and flashing lights.
 
