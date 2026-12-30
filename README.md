@@ -1,62 +1,70 @@
 # Last Stop · Manhattan
 
-**[Release per Windows](https://github.com/fra84x/last-stop-manhattan/releases)**　·　[Comandi](Immagini/Comandi.png)　·　[Prestazioni](PRESTAZIONI.txt)　·　[Crediti](CREDITI.txt)
+**[Windows releases](https://github.com/fra84x/last-stop-manhattan/releases)**　·　[Player guide](PLAYER-GUIDE.md)　·　[Benchmarks](BENCHMARKS.md)　·　[Credits](CREDITS.txt)
 
-Alle tue spalle c’è la 43ª. Davanti, il primo taxi fermo e sette infetti nella pioggia. Hai quattordici colpi e una via di fuga. Supera cinque ondate e raggiungi la stazione **Times Sq – 42 St**.
+You have fourteen rounds, seven infected closing in and a yellow cab between you and the first one. Fight through five waves in Times Square, then make it to the subway at **42nd Street**.
 
-![Combattimento in prima persona sulla piazza di Times Square di notte](Immagini/Partita.png)
+![First-person combat on a rain-soaked street in Times Square](Images/Combat.png)
 
-## Inizia una partita
+> The bilingual Windows demo is in testing. The download will appear under Releases once the build is verified.
 
-1. Nella sezione [Releases](https://github.com/fra84x/last-stop-manhattan/releases) scegli la versione Windows. Fra gli allegati scarica **Last-Stop-Manhattan-Win64.zip**. Gli archivi automatici *Source code* contengono la pagina e le immagini.
-2. Estrai l’intero ZIP in una cartella scrivibile. Lascia la cartella `Windows` accanto ai comandi di avvio e leggi le [condizioni d’uso](CONDIZIONI.txt).
-3. Apri **AVVIA.cmd** e premi **Invio**. Il gioco salva le preferenze e il record nella cartella locale `Profilo`.
+## Play the demo
 
-È una demo gratuita per giocatore singolo. Puoi giocarci offline. Contiene scene horror, sangue e lampi di luce.
+Last Stop is a free, single-player survival horror game for Windows. It runs offline. The demo contains blood, horror scenes and flashing lights.
 
-| Azione | Tasti |
+1. Open [Releases](https://github.com/fra84x/last-stop-manhattan/releases) and look for **Last-Stop-Manhattan-Win64.zip** under Assets. GitHub’s automatic *Source code* downloads contain the project page and screenshots.
+2. Extract the entire ZIP into a writable folder and read the [terms of use](TERMS.txt). Keep the `Windows` folder next to the launchers.
+3. Run **AVVIA.cmd**. Select **English** or **Italiano** on first launch, then press **Enter** to start a game. Press **L** on the title screen to change languages later.
+
+## Survive the first wave
+
+You start at 100 health. Walk over weapons and supplies to collect them. Green medical kits restore up to 35 health. If you have full health, the kit stays on the ground. After the fifth wave, follow the marker to the subway. Choose **Endless Survival** if you want to keep fighting.
+
+| Action | Controls |
 | --- | --- |
-| Cammina, corri, salta | WASD, Maiusc, Spazio |
-| Guarda intorno | Mouse, touchpad o frecce |
-| Spara, mira | Clic sinistro o Ctrl, clic destro o E |
-| Scegli un’arma, ricarica | 1, 2, 3 o rotella, R |
-| Accendi la torcia, apri la mappa | F, M |
-| Comandi, pausa | F1, Esc |
-| Foto, scatto rapido | O, K |
-| Prestazioni, grafica | F4, F7 |
+| Move, sprint, jump | WASD, Shift, Space |
+| Look around | Mouse, touchpad or arrow keys |
+| Fire | Left click or Ctrl |
+| Aim | Right click or E |
+| Select a weapon | 1, 2, 3 or mouse wheel |
+| Reload | R |
+| Flashlight, map | F, M |
+| Controls, pause | F1, Esc |
+| Photo mode, quick shot | O, K |
+| Frame rate, graphics | F4, F7 |
 
-Parti con 100 punti salute. Passa sopra le armi per raccoglierle. I kit verdi recuperano fino a 35 punti. Se giochi sul portatile, puoi tenere premuto W e usare le frecce insieme a Ctrl per girarti e sparare. La modalità **Sopravvivenza infinita** continua finché rimani in vita.
+Playing on a laptop? You can keep moving with **W**, turn with the **arrow keys** and fire with **Ctrl**. This also works when the touchpad ignores swipes while you type.
 
-## Una passeggiata a Manhattan
+## Explore Midtown
 
-| Times Square di giorno | La Sirena | West 44th Street |
+| Times Square by day | The Siren | West 44th Street |
 | --- | --- | --- |
-| [![Times Square di giorno](Immagini/Giorno.png)](Immagini/Giorno.png) | [![Primo piano della Sirena](Immagini/Sirena.png)](Immagini/Sirena.png) | [![Strada del quartiere dei teatri](Immagini/Teatri.png)](Immagini/Teatri.png) |
+| [![Daylight at One Times Square](Images/Daylight.png)](Images/Daylight.png) | [![A close-up of the Siren](Images/Siren.png)](Images/Siren.png) | [![The Theater District after dark](Images/Theaters.png)](Images/Theaters.png) |
 
-**GIORNO.cmd** e **PANORAMA.cmd** aprono la visita senza nemici. Usa **P** e le frecce per esplorare le 39 vedute. Con **F8** al titolo puoi osservare i quattro personaggi. Le schermate provengono dal gioco.
+Launch **GIORNO.cmd** for daylight or **PANORAMA.cmd** for a night tour without enemies. Press **P** to pause and use the arrow keys to browse 39 viewpoints. At the title screen, **F8** opens the character gallery.
 
-L’area percorribile è il tratto di Midtown tra la 42ª e la 47ª, dalla Sesta all’Ottava Avenue. Le viste più lontane sono panoramiche. Edifici, strade e arredi combinano dati pubblici di New York e ricostruzioni artistiche. Le auto sono ferme. Le insegne e alcuni particolari sono di fantasia.
+The walkable area covers Midtown from 42nd to 47th Street between Sixth and Eighth Avenues. The skyline and bridges extend beyond that area. The city combines New York public data with original models. Vehicles are stationary. Some signs, storefronts and street details are fictional. All screenshots come from the game.
 
-## Grafica e requisiti
+## Graphics and performance
 
-Windows x64, DirectX 12, GPU compatibile con Shader Model 6, driver aggiornati. Non serve installare Unreal Engine. Per i dettagli tecnici e i comandi completi leggi la [guida](LEGGIMI.txt).
+You need 64-bit Windows, DirectX 12, a graphics card with Shader Model 6 support and current drivers. The Windows build includes the runtime. No editor or online account is required.
 
-Con **F7** scegli la ricostruzione dell’immagine. Sulle RTX supportate **F6** confronta DLSS Super Resolution e TSR a parità di risoluzione interna. Per un ritratto prova DLAA. Per misurare le cinque ondate sul tuo PC premi **F7** e poi **B** dal titolo.
+Open **F7** to select an image reconstruction mode. On supported RTX cards, **F6** compares DLSS Super Resolution and TSR at the same internal resolution. Try DLAA for close-ups. Press **F7**, then **B** at the title screen to run all five waves as a benchmark.
 
-| Uscita | Profilo | Media su cinque ondate |
+| Output | Preset | Average over five waves |
 | --- | --- | ---: |
-| 1920 × 1200 | Ultra · DLSS Qualità | 107,7 fps |
-| 2560 × 1600 | Ultra · DLSS Qualità | 75,0 fps |
-| 3840 × 2160 | Ultra · DLSS Prestazioni | 50,8 fps |
+| 1920 × 1200 | Ultra · DLSS Quality | 107.7 fps |
+| 2560 × 1600 | Ultra · DLSS Quality | 75.0 fps |
+| 3840 × 2160 | Ultra · DLSS Performance | 50.8 fps |
 
-Misurazioni fuori schermo sulla versione Windows con una GeForce RTX 5070 Laptop GPU. La prova usa comandi automatici in tempo reale, senza generazione di fotogrammi. La velocità effettiva dipende dalla scena e dal computer.
+These [benchmark results](BENCHMARKS.md) were measured offscreen on a GeForce RTX 5070 Laptop GPU using scripted inputs in real time. Frame generation was off. Performance varies with hardware, power settings and the scene.
 
-## Integrità del download
+## Verify the download
 
-In PowerShell, dalla cartella del download, puoi confrontare l’impronta ottenuta con il valore nel [file SHA-256](Last-Stop-Manhattan-Win64.sha256) della versione 0.1.0.
+Compare the result of the following PowerShell command with the SHA-256 file attached to the same release.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\Last-Stop-Manhattan-Win64.zip
 ```
 
-Per segnalare un problema usa [Issues](https://github.com/fra84x/last-stop-manhattan/issues) indicando versione, GPU, risoluzione, comandi premuti e passaggi per riprodurlo. Evita dati personali nei messaggi e negli allegati.
+[Report a problem](https://github.com/fra84x/last-stop-manhattan/issues) with your game version, graphics card, resolution and the steps that reproduce it. Please remove any personal information from screenshots or logs before posting.

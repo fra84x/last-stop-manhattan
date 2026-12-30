@@ -1,0 +1,315 @@
+LAST STOP   /   MANHATTAN
+Original single-player prototype
+
+Engine and production
+Unreal Engine 5.9, Blender 5.2.1 and C++.
+The playable area recreates a section of Midtown around Times Square.
+Characters, variants, wounds, accessories, motion, game objects, signs,
+vehicles, interface and sound were developed for Last Stop.
+
+Base meshes and materials
+CC0 resources from MakeHuman Community and MPFB provided the original
+body meshes, some clothing, skin maps, eyes, hair, teeth, rig and weights.
+The infection maps by sohh come from the Masks pack. The source materials
+also include a map by Naim Abbassi. The original source project's asset
+inventory lists the files and their SHA-256 checksums.
+
+https://static.makehumancommunity.org/assets/assetpacks.html
+https://github.com/makehumancommunity/mpfb2/blob/master/LICENSE.md
+
+Environment and materials
+Poly Haven models, textures and HDR sky, CC0.
+https://polyhaven.com/license
+For each asset page, append its name to https://polyhaven.com/a/
+
+asphalt_02, concrete_pavement, dirty_concrete, red_bricks_04,
+rusty_metal_04, denim_fabric, fabric_leather_01,
+qwantani_dusk_2_puresky, can_rusted, cardboard_box_01,
+concrete_road_barrier, fire_hydrant, flood_lights, metal_trash_can,
+modular_chainlink_fence, modular_electricity_poles,
+modular_urban_apartments_facade, painted_wooden_bench,
+planter_box_01, plastic_crate_01, shrub_02, street_lamp_01,
+street_lamp_02, street_rat, trashbag, utility_box_01,
+utility_box_02, water_manhole_cover, wooden_crate_01.
+
+Unreal Engine
+Last Stop - Manhattan uses Unreal® Engine. Unreal® is a trademark or
+registered trademark of Epic Games, Inc. in the United States of
+America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+See Windows/NOTICES.txt for additional acknowledgments.
+
+
+Studio Cinema edition
+The four heads were made in MetaHuman Creator in Unreal Engine 5.9.
+The starting characters from Epic were Celeste, Walter, Isaiah and Bruce.
+MetaHuman Animator processed synthetic tracks for the facial performances.
+RigLogic converted them to sequences. A locally generated and processed
+synthetic guide provided the Siren's voice. The original bodies, clothing
+and accessories were adapted in Blender.
+https://www.metahuman.com/license
+
+NVIDIA DLSS Super Resolution and DLAA
+The NYTemporal module integrates NVIDIA NGX DLSS SDK v310.9.16 with
+Direct3D 12. The NVIDIA license is included at
+Windows/NYGame/Plugins/NYTemporal/ThirdParty/NGX/LICENSE.txt
+https://github.com/NVIDIA/DLSS/releases/tag/v310.9.16
+
+Video
+The trailer features in-engine footage, animations of the four characters
+and a first-person sequence. Electronic music and ambient sounds were
+produced for Last Stop.
+
+Geography and architecture
+This is an independent interpretation of the data credited below.
+No public agency or venue operator produced, tested or endorsed this game.
+Surveys, footprints and addresses may refer to different years. Roof and
+spire heights may differ. Geometry is simplified and street level uses
+a local reference elevation. Do not use the game for navigation.
+
+City of New York, NYC Open Data
+Building Footprints · location, outline and roof elevation
+https://data.cityofnewyork.us/d/5zhs-2jue
+NYC 3D Building Model · multipatch solids in DA10, DA12, DA13 and DA19
+https://data.cityofnewyork.us/d/tnru-abg2
+https://maps.nyc.gov/download/3dmodel/
+CSCL · street and bridge centerlines
+https://data.cityofnewyork.us/d/inkn-q76z
+NYC DOT · sidewalks, roadbeds and plazas
+https://data.cityofnewyork.us/d/52n9-sdep
+https://data.cityofnewyork.us/d/i36f-5ih7
+https://data.cityofnewyork.us/d/k5k6-6jex
+Borough boundaries and shoreline
+https://data.cityofnewyork.us/d/gthc-hcne
+AddressPoint · street numbers and building identification numbers
+https://data.cityofnewyork.us/d/uf93-f8nk
+NYC Parks · tree inventory
+https://data.cityofnewyork.us/d/hn5i-inap
+Central Park · park and lake boundaries
+https://data.cityofnewyork.us/d/enfh-gkve
+https://data.cityofnewyork.us/d/pjs3-c3z5
+NYC Planimetric Database · spot elevations in feet
+https://data.cityofnewyork.us/d/9uxf-ng6q
+Land Cover Raster Data 2017 · vegetation and paved surface classes
+https://data.cityofnewyork.us/d/he6d-2qns
+Land cover uses the city's six-inch raster classification. Tree crowns,
+heights and park furniture are simulated. The terrain interpolates 2,935
+elevation samples and meets the game surface along the boundary. The
+shoreline was adapted for distant views.
+Bow Bridge · city footprint, historical records and restoration
+Placement follows structure 13233000112.0. The span measures about
+26.62 meters. Railings, ironwork, planters and colors are interpretations.
+https://data.cityofnewyork.us/d/r9cu-9r7b
+https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny1500/ny1587/data/ny1587data.pdf
+https://www.centralparknyc.org/restoration/restoration-of-central-parks-cast-iron-bridges
+https://www.echonyc.com/~parks/books/bridges19.html
+MTA · subway entrances
+https://data.ny.gov/d/i9wp-a4ja
+
+Architectural references
+NYC Landmarks Preservation Commission · Chrysler and Paramount Buildings
+https://s-media.nyc.gov/agencies/lpc/lp/0992.pdf
+https://s-media.nyc.gov/agencies/lpc/lp/1566.pdf
+Midtown · artistic reconstructions of the skyline and building crowns
+https://www.kpf.com/project/one-vanderbilt
+https://www.shoparc.com/projects/111-west-57-street-2/
+https://smithgill.com/work/central_park_tower/
+https://www.vinoly.com/works/432-park-avenue/
+Duffy Square
+https://nycgovparks.org/parks/M093/history
+https://www.timessquarenyc.org/retail/tkts-times-square
+Theatre District
+https://shubert.nyc/theatres/shubert/
+https://shubert.nyc/theatres/majestic/
+https://shubert.nyc/theatres/broadhurst/
+NYC DOT · East River bridges
+https://www.nyc.gov/html/dot/html/infrastructure/queensboro-bridge.shtml
+https://www.nyc.gov/html/dot/html/infrastructure/williamsburg-bridge.shtml
+https://www.nyc.gov/html/dot/html/infrastructure/manhattan-bridge.shtml
+https://www.nyc.gov/html/dot/html/bridges/brooklyn_bridge.shtml
+
+Billboards and posters feature original fictional artwork made for the
+game. Windows, finishes, lighting, bridges and street furniture are
+interpretations. The city film follows a directed camera path in Unreal.
+
+Daytime views and West 44th Street theaters
+Poly Haven · Kloppenheim 03 Pure Sky, CC0
+https://polyhaven.com/a/kloppenheim_03_puresky
+NYC Landmarks Preservation Commission
+Shubert Theatre · https://s-media.nyc.gov/agencies/lpc/lp/1378.pdf
+Majestic Theatre · https://s-media.nyc.gov/agencies/lpc/lp/1355.pdf
+Broadhurst Theatre · https://s-media.nyc.gov/agencies/lpc/lp/1323.pdf
+Photographic references on Wikimedia Commons, CC BY 2.0
+Chmpgnrose · To Kill A Mockingbird (48846619033)
+Ajay Suresh · Majestic Theater - The Phantom of the Opera (48193458042)
+https://creativecommons.org/licenses/by/2.0/
+Photographs served as visual references for newly modeled facades.
+
+Duffy Square · positions, dimensions and steps
+NYC Public Design Commission · https://data.cityofnewyork.us/d/2pg3-gcaa
+NYC Parks · https://data.cityofnewyork.us/d/6rrm-vxj9
+https://nycgovparks.org/parks/father-duffy-square/monuments/416
+https://nycgovparks.org/parks/M093/monuments/282
+https://www.nyc.gov/html/film/html/news_2008/110108_tkts_booth_reopens.shtml
+https://www.chrofi.com/projects/tkts
+The statues reinterpret two character poses. Base shapes and some
+ornamental details are approximate.
+West 43rd Street pedestrian pavilions
+City of New York footprints, BIN 1090889 and 1088995.
+https://data.cityofnewyork.us/d/5zhs-2jue
+The city lists both illuminated flags as 35 feet long.
+https://www.nyc.gov/html/om/html/99b/pr341-99.html
+https://www.dvidshub.net/news/printable/81365
+U.S. Army Corps of Engineers · 2017 work
+https://www.nad.usace.army.mil/Media/News-Stories/Article/2740057/usace-real-estate-the-foundation-of-military-recruiting/
+Visual references on Wikimedia Commons
+Ajay Suresh, CC BY 2.0
+https://commons.wikimedia.org/wiki/File:NYPD_Times_Square_(51494330971).jpg
+https://commons.wikimedia.org/wiki/File:NYPD,_Times_Square,_2021_(cropped).jpg
+Ypsilon from Finland, CC0
+https://commons.wikimedia.org/wiki/File:Recruiting_station_on_Times_Square.jpg
+The pavilions draw on photographs from different years. Badges are
+fictional decorations. Heights are visual estimates of the exteriors.
+No reference photograph was used as a texture.
+Vehicles and rooftops
+The long-wheelbase yellow cab is an original Blender model informed by
+Taxi and Limousine Commission guidance and the proportions of a comparable
+commercial vehicle. License identifiers, plates and markings are props.
+https://www.nyc.gov/site/tlc/passengers/your-ride.page
+https://www.nissanusa.com/content/dam/Nissan/us/vehicle-brochures/2018/2018-nv200-compact-cargo-brochure-en.pdf
+Rooftop equipment fits the free areas of the surveyed roof geometry.
+Tanks, stair towers, antennas and ducts are artistic reconstructions.
+Building information cards retain the city's published elevations.
+
+Brooklyn Bridge
+The towers, arches, four cables and walkway follow published dimensions.
+Lighting, railings, anchorages and approaches are simplified.
+The bridge sequences are panoramic views.
+https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml
+National Park Service · National Register of Historic Places · The Brooklyn Bridge
+https://npgallery.nps.gov/GetAsset/763eefb2-3e0e-44e3-be5e-c7bdd9608e7b/
+
+East River parks and waterfront
+Four bridge views include the riverbanks and FDR Drive.
+NYC Parks · positions of 7,970 trees and 347 green spaces.
+https://data.cityofnewyork.us/d/hn5i-inap
+https://data.cityofnewyork.us/d/enfh-gkve
+Tree crowns use four species groups. Height, color, size, the elevated
+stretch of FDR Drive and pier finishes are interpretations. Street axes
+follow New York City's CSCL lines.
+
+WEST 43RD STREET   ·   SEVENTH AVENUE INTERSECTION
+
+City open data provided the base footprints. Facades, entryways, mullions,
+billboards, street furniture and vehicles are hand modeled or generated
+from custom rules. Proportions, dimensions and finishes combine published
+data with visual estimates. The photographs listed below were external
+references. No Google survey photography was used to reconstruct geometry,
+textures or films for this offline edition.
+
+One Times Square and observation deck
+https://onetimessquare.com/press-release/one-times-square-launches-times-square-skywalk-experience
+https://onetimessquare.com/new-years-eve-ball/facts
+https://snadisplays.com/projects/one-times-square/
+
+3 Times Square, 4 Times Square and 1500 Broadway
+https://www.fxcollaborative.com/projects/46/3-times-square/
+https://www.nasdaq.com/marketsite/advertising
+The screen campaigns are original and the financial data is fictional.
+Generated fashion and music imagery is integrated into animated materials
+in Unreal Engine.
+
+Pedestrian spaces and street furniture
+https://www.nyc.gov/site/cecm/permitting/times-square.page
+https://www.snohetta.com/projects/times-square
+https://wausautile.com/Projects/Times-Square.cfm
+https://data.cityofnewyork.us/d/5zhs-2jue
+https://data.cityofnewyork.us/d/tnru-abg2
+Manhole covers and grates simplify city drawings SE39 and Type R.
+Drainage, covers, tactile paving and obstacle locations are approximate.
+https://www.nyc.gov/assets/ddc/downloads/publications/NYCDEPSEWERDESIGNSTANDARDS_RevisedSep2025.pdf
+
+Original vehicles
+The SUV footprint draws on the 2024 Ford Pro guide.
+https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/fleet-vehicles/police/24_FordPro_Police_guide.pdf#page=31
+https://www.nyc.gov/site/tlc/businesses/taxicab-logo-vehicles.page
+Bodywork and interiors are interpretations. Fleet numbers, badges,
+plates and emergency vehicles are props. Names and abbreviations identify
+city locations and services. The game is independent of the organizations
+and companies depicted.
+
+Photographic references on Wikimedia Commons
+
+Ajay Suresh   ·   CC BY 4.0   https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:One_Times_Square_(55283845269).jpg
+https://commons.wikimedia.org/wiki/File:3_Times_Square_(55283615431).jpg
+https://commons.wikimedia.org/wiki/File:1500_Broadway_(55282696232).jpg
+
+Busition   ·   CC BY 4.0   https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Chase_Bank_Times_Square_(August_2025).jpg
+
+Erik Drost   ·   CC BY 2.0   https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:NASDAQ_(6279257849).jpg
+
+Paul Lowry   ·   CC BY 4.0   https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:4_Times_Square_(the_Cond%C3%A9_Nast_Building)_%26_1_Bryant_Park_(Bank_of_America_Tower).jpg
+
+VynedJ   ·   CC BY 4.0   https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:NYPD_Explorer_20261003.jpg
+
+Kidfly182   ·   CC BY 4.0   https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:NYPD_108th_Precinct_Ford_Explorer.jpg
+https://commons.wikimedia.org/wiki/File:NYPD_108th_Precinct_Ford_Explorer_001.jpg
+https://commons.wikimedia.org/wiki/File:NYPD_2023_Ford_Explorer_009.jpg
+https://commons.wikimedia.org/wiki/File:FDNY_Ambulance_2154.jpg
+https://commons.wikimedia.org/wiki/File:FDNY_Ambulance_1651.jpg
+https://commons.wikimedia.org/wiki/File:FDNY_Ambulance_1389.jpg
+https://commons.wikimedia.org/wiki/File:FDNY_Ambulance_1389_001.jpg
+https://commons.wikimedia.org/wiki/File:FDNY_Ambulance_1389_002.jpg
+
+S5A-0043   ·   CC BY 4.0   https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:(USA-New_York)_NYC_Medallion_Cab_Nissan_NV200_NY-Taxi-Y204309C_2024-06-15.jpg
+https://commons.wikimedia.org/wiki/File:(USA-New_York)_NYC_Medallion_Cab_Nissan_NV200_NY-Taxi-Y200747C_2024-06-15.jpg
+https://commons.wikimedia.org/wiki/File:(USA-New_York)_NYC_Medallion_Cab_Nissan_NV200_NY-Taxi-Y204070C_2024-06-19.jpg
+
+Eden, Janine and Jim from New York City   ·   CC BY 2.0   https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:79th_Street_Transverse_(51431108734).jpg
+
+Mjrmtg   ·   CC BY 4.0   https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:2023_Greater_Valdosta_Community_Christmas_Parade_085.jpg
+
+Around 42nd and 43rd Streets
+-----------------------------
+Part of the sidewalk outside 3 Times Square was missing from city plans.
+The model fills the gap using the roadbed edge and building footprint.
+Its elevation is estimated. The facades of 5 and 7 Times Square, their
+bracing and lit interiors are artistic interpretations.
+https://www.bxp.com/properties/7-times-square
+https://www.skyscrapercenter.com/building/times-square-tower/1226
+https://5timessquare.com/wp-content/uploads/2023/05/5TimesSquare.pdf
+https://www.cvataxi.com/taxi-advertising-services
+
+LinkNYC inventory, NYC Office of Technology and Innovation
+https://data.cityofnewyork.us/d/s4kf-3yrf
+Kiosk shape modeled in Blender from NYC DoITT Technical Memorandum
+15DIT001Y of May 26, 2021 and reference photographs. Four of the 17 kiosks
+were shifted 14 to 70 cm to keep their entire base on the sidewalk.
+The services and buttons are decorative.
+
+The following photographs informed shapes and materials. The game package
+does not include these images.
+
+Eden, Janine and Jim from New York City   ·   CC BY 2.0   https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Times_Square_Towers_(4641249384).jpg
+https://commons.wikimedia.org/wiki/File:Times_Square_Tower_(8156041008).jpg
+https://commons.wikimedia.org/wiki/File:5_Times_Square_II_(8156029768).jpg
+https://commons.wikimedia.org/wiki/File:5_Times_Square_I_(8156007823).jpg
+https://commons.wikimedia.org/wiki/File:Eighth_Avenue_Night_(50539975122).jpg
+
+Jim.henderson   ·   CC BY 3.0   https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:3d_Av_16_St_LinkNYC_station_jeh.JPG
+https://commons.wikimedia.org/wiki/File:3rd_Av_LinkNYC_keyboard_jeh.JPG
+
+Billie Grace Ward   ·   CC BY 2.0   https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:2019-07-23_LinkNYC.jpg

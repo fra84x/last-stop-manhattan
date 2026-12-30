@@ -1,0 +1,36 @@
+LAST STOP · MANHATTAN
+Windows demo terms of use
+
+Read these terms before launching the game. If you do not accept them,
+do not use the demo. Mandatory rights under applicable law remain in force.
+
+You may download, install and run the demo free of charge for personal use.
+You may share the release link, the official trailer and recordings of your
+own gameplay. The project and its original content remain the property of
+their respective rights holders. This license grants no right to the
+source code or to resell the game.
+
+You may use Unreal Engine and Epic Games components only in object code
+form as an inseparable part of the demo and only as needed to play it.
+You may not extract them or incorporate them in other products, services
+or projects. To the fullest extent allowed by law, all representations,
+warranties, conditions and liabilities of any kind relating to the
+technology licensed by Epic Games are expressly disclaimed, including
+those relating to fitness, quality and freedom from errors.
+
+You may use NVIDIA components only as part of the game. NVIDIA and its
+licensors retain all rights to their components. You may not extract
+them, redistribute them separately, modify, disassemble, decompile or
+reverse engineer them, circumvent their protections or remove proprietary
+notices. The restrictions on use and the intellectual property protections
+in the enclosed NVIDIA license apply, subject to mandatory rights under law.
+
+Third-party materials are subject to their own licenses. These terms do
+not limit rights independently granted under third-party licenses or
+rights in public domain material. This is an experimental demo and may
+contain defects. You may stop using it at any time.
+
+See the credits and notices in the extracted folder
+  CREDITI.txt
+  Windows/NOTICES.txt
+  Windows/NYGame/Plugins/NYTemporal/ThirdParty/NGX/LICENSE.txt
