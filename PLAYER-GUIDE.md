@@ -2,7 +2,7 @@
 
 ## First launch
 
-Download **Last-Stop-Manhattan-Setup-Win64.exe** from the [latest release](https://github.com/fra84x/last-stop-manhattan/releases). Open it, read the terms, choose the installation folder and follow the steps. You can add a desktop shortcut. Start **Last Stop Manhattan** from the Windows Start menu.
+Download **Last-Stop-Manhattan-Setup-Win64.exe** from the [latest release](https://github.com/fra84x/last-stop-manhattan/releases/latest). Open it, read the terms, choose the installation folder and follow the steps. You can add a desktop shortcut. Start **Last Stop Manhattan** from the Windows Start menu.
 
 Select **English** or **Italiano** with the arrow keys and press Enter. You can also click a language or press **1** for Italian or **2** for English. The game remembers your choice. Press **L** at the title screen, in the pause menu or in the controls menu to change it. You can switch languages while paused without restarting the current wave. The Siren speaks Italian with subtitles in your selected language.
 
